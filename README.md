@@ -1,0 +1,2 @@
+# Multi-Agent-System-Counting-Agents-with-Distraction
+This Python project uses the SPADE framework to create a multi-agent system with two counting agents that increment and exchange a counter value. A third distracting agent sends random numbers to disrupt them. Each agent employs a finite state machine to manage behavior, transitioning between sending, receiving &amp; distracted states for interaction.
